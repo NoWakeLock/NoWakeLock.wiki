@@ -1,4 +1,4 @@
-# FAQ
+## Main
 
 What is Wakelock/Alarm/Service and how can I set it to maximize the effect?
 
