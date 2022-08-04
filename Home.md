@@ -1,4 +1,4 @@
-# NoWakelock official wiki
+## NoWakelock
 
 NoWakelock allows you to easily control the frequency and duration of waking up your Android device to save power consumption.
 
@@ -35,3 +35,7 @@ NoWakelock 可以让你轻松的控制 Android 设备的唤醒的频率和持续
 - 2.0 版本与之前版本数据库不兼容,需要清除全部应用数据.
 
 ## Chat group / 用户讨论群组
+
+[Discord](https://discord.gg/kewmG5AShQ)
+
+
