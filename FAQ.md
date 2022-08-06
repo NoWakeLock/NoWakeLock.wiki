@@ -10,12 +10,13 @@ Official Documents
 ### Wrong operation causes the device to fail to boot
 
 There are two cases
-- The reason is the bug of Nowakelock, you need to uninstall Xposed framework and enter the system to clear Nowakelock data.
- - Go to RE -> File Management -> `/data/adb/modules` and select Xposed module and delete the folder.
 
-If you have restricted the important system wake-up lock by mistake, you don't need to uninstall Xposed framework at this time.
-- Go to RE -> File Management -> `/data/misc/xxx-xxx-xxx/prefs/com.js.nowakelock` folder and delete it
-  - `xxx-xxx-xxx` is a long random string, which may be different for each machine.
+- The reason is the bug of Nowakelock, you need to uninstall Xposed framework and enter the system to clear Nowakelock data.
+  - Go to RE -> File Management -> `/data/adb/modules` and select Xposed module and delete the folder.
+
+- If you have restricted the important system wake-up lock by mistake, you don't need to uninstall Xposed framework at this time.
+  - Go to RE -> File Management -> `/data/misc/xxx-xxx-xxx/prefs/com.js.nowakelock` folder and delete it
+    - `xxx-xxx-xxx` is a long random string, which may be different for each machine.
 - If you are not sure, you can only clear the Nowakelock data after entering the system to restore the error.
 
 ### Whether private data is collected
