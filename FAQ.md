@@ -5,7 +5,11 @@ Official Documents
 - [alarms](https://developer.android.com/training/scheduling/alarms)  
 - [services](https://developer.android.com/guide/components/services)
 
+Another XDA GUIDE -> [[GUIDE] The Total Newb's Guide to Wakelocks](https://forum.xda-developers.com/t/guide-the-total-newbs-guide-to-wakelocks.1827676/)
+
 [Amplify](https://forum.xda-developers.com/t/mod-xposed-amplify-battery-extender-control-alarms-services-and-wakelocks.2853874/) offer some Wakelock/Alarm/Service information -> [Amplify](https://docs.google.com/spreadsheets/d/19S0tKF-kfozACgnGIX0gYFBe1K8_R3NBloP4Q1FgpIU/edit#gid=2072742181)
+
+[WakeBlock](https://github.com/MrLast98/WakeBlock) also offer some information -> [wakelocks](https://github.com/MrLast98/WakeBlock/blob/master/wakelocks.md)
 
 ### Wrong operation causes the device to fail to boot
 
