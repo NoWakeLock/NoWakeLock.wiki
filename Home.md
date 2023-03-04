@@ -36,6 +36,8 @@ NoWakelock 可以让你轻松的控制 Android 设备的唤醒的频率和持续
 
 ## Chat group / 用户讨论群组
 
+Telegram: [@NoWakelock](https://t.me/nowakelock)
 Discord: [@NoWakelock](https://discord.gg/kewmG5AShQ)
+
 
 
